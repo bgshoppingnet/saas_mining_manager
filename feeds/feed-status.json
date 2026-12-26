@@ -1,22 +1,22 @@
 {
-  "source_generated_at": "2026-12-26T06:11:22Z",
+  "source_generated_at": "2026-12-26T14:58:28Z",
   "currency": "EUR",
-  "source_rows": 11025,
-  "pazaruvaj_products": 11025,
-  "google_products": 11025,
-  "ai_products": 11025,
+  "source_rows": 11012,
+  "pazaruvaj_products": 11012,
+  "google_products": 11012,
+  "ai_products": 11012,
   "shopmania_products": 10000,
   "shopmania_limit": 10000,
   "excluded": {},
   "image_fields": {
     "pazaruvaj.xml": {
-      "offers": 11025,
-      "with_image": 11025,
+      "offers": 11012,
+      "with_image": 11012,
       "missing_image": 0
     },
     "google-shopping.xml": {
-      "offers": 11025,
-      "with_image": 11025,
+      "offers": 11012,
+      "with_image": 11012,
       "missing_image": 0
     },
     "shopmania.xml": {
@@ -25,13 +25,13 @@
       "missing_image": 0
     },
     "ai-products.json": {
-      "offers": 11025,
-      "with_image": 11025,
+      "offers": 11012,
+      "with_image": 11012,
       "missing_image": 0
     },
     "meta-catalog.xml": {
-      "offers": 11025,
-      "with_image": 11025,
+      "offers": 11012,
+      "with_image": 11012,
       "missing_image": 0
     }
   },
